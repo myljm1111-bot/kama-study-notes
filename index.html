@@ -86,7 +86,7 @@
 <details><summary>03　금요일 업체를 확정했고 월요일이 대체공휴일이라면?</summary><p>화요일이 평일이면 화요일 18시까지 선정결과를 공개한다. 계약서 작성일까지 기다리지 않는다.</p></details>
 <details><summary>04　입대의 전원이 단톡방에서 찬성했다면 바로 발주할까?</summary><p>정식 의결이 필요한 경우 채팅만으로 진행하지 않는다. 적법한 의결을 거쳐 업체와 조건을 회의록에 남긴다.</p></details>
 <details><summary>05　감사 요청과 장기수선계획 수시조정의 동의 기준은?</summary><p>감사 요청은 법정 사유와 전체 입주자등 20% 이상 동의, 수시조정은 관리여건상 필요와 전체 입주자 과반수 서면동의다. 동의권자 범위가 다르다.</p></details></section>
-<footer>2026. 12. 12. 오전 강의 녹취와 수의계약 복습 사례를 바탕으로 만든 개인 학습노트. 실제 집행 전 최신 시행본과 단지 관리규약을 확인한다. 아래 원문은 인터넷 연결 시 열린다.<br>
+<footer><a href="#notice">↑ 맨 위로</a><br>2026. 12. 12. 오전 강의 녹취와 수의계약 복습 사례를 바탕으로 만든 개인 학습노트. 실제 집행 전 최신 시행본과 단지 관리규약을 확인한다. 아래 원문은 인터넷 연결 시 열린다.<br>
 <a href="https://www.law.go.kr/법령/질서위반행위규제법">질서위반행위규제법 §§16~25, 38, 44~45</a>
 <a href="https://www.law.go.kr/법령/공동주택관리법">공동주택관리법 §§27~29, 93</a>
 <a href="https://www.law.go.kr/법령/공동주택관리법시행령">시행령 별표 9</a>
@@ -95,7 +95,7 @@
 </article></main>
 <script>
 const el=id=>document.getElementById(id), links=[...document.querySelectorAll('nav a')], sections=[...document.querySelectorAll('section')];
-function focusChapter(){let i=0;sections.forEach((s,n)=>{if(s.getBoundingClientRect().top<115)i=n});if(innerHeight+scrollY>=document.documentElement.scrollHeight-3)i=7;links.forEach((a,n)=>a.classList.toggle('on',n===i));let a=links[i],nav=a.parentNode;if(nav.scrollWidth>nav.clientWidth)nav.scrollLeft=a.offsetLeft-(nav.clientWidth-a.offsetWidth)/2}
+function focusChapter(){let i=0;sections.forEach((s,n)=>{if(s.getBoundingClientRect().top<115)i=n});if(innerHeight+scrollY>=document.documentElement.scrollHeight-3)i=sections.length-1;links.forEach((a,n)=>a.classList.toggle('on',n===i));let a=links[i],nav=a.parentNode;if(nav.scrollWidth>nav.clientWidth)nav.scrollLeft=a.offsetLeft-(nav.clientWidth-a.offsetWidth)/2}
 addEventListener('scroll',focusChapter,{passive:true});focusChapter();
 const checks=[...document.querySelectorAll('#tasks input')],key='kama-1212-v1';
 function update(){let n=checks.filter(c=>c.checked).length;el('count').textContent=n+' / 10 완료';document.querySelector('progress').value=n;try{localStorage.setItem(key,JSON.stringify(checks.map(c=>c.checked)))}catch{el('save').textContent='이 환경에서는 창을 닫으면 체크가 사라질 수 있다.'}}
